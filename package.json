@@ -1,0 +1,17 @@
+{
+  "name": "tripmuse-nyc",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm -C server dev & pnpm -C client dev",
+    "dev:server": "pnpm -C server dev",
+    "dev:client": "pnpm -C client dev",
+    "dev:replit": "pnpm install && pnpm -C client build && pnpm -C server prisma:generate && pnpm -C server prisma:migrate && pnpm -C server dev",
+    "build": "pnpm -C server build && pnpm -C client build",
+    "start": "pnpm -C server start",
+    "postinstall": "pnpm -C server prisma:generate"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

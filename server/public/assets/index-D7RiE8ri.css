@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;:root{color-scheme:light dark}@layer utilities{.shadow-3xl{box-shadow:0 35px 60px -12px #00000040}.shadow-card{box-shadow:0 20px 25px -5px #0000001a,0 10px 10px -5px #0000000a}.shadow-card-hover{box-shadow:0 50px 100px -20px #0000004d,0 30px 60px -30px #0003}}
